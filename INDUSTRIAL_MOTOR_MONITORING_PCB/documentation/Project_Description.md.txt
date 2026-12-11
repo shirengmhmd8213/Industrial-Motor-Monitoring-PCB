@@ -1,0 +1,85 @@
+# Project Documentation
+## Industrial Motor Monitoring System
+
+### 1. Project Introduction
+This project focuses on the design of a two-layer Printed Circuit Board (PCB) for an industrial motor monitoring system using Altium Designer.
+
+The main purpose of the system is to acquire and process motor-related measurement data, monitor operating conditions, and provide communication capabilities for external monitoring systems.
+
+### 2. System Architecture
+
+The hardware design consists of the following functional blocks:
+
+- **Microcontroller Unit:** STM32F103C8T6 for data acquisition and system control.
+- **Temperature Measurement:** PT100 RTD sensor interface using the MAX31865 converter.
+- **Current Measurement:** SCT-013 current sensor interface with analog signal conditioning.
+- **Analog Signal Conditioning:** LM318 operational amplifiers for signal processing.
+- **Communication Interface:** MAX3485 transceiver for RS485 communication.
+- **Power Supply:** Power conversion and regulation circuits for the required voltage rails.
+
+### 3. Main Hardware Components
+
+| Component | Function |
+|---|---|
+| STM32F103C8T6 | Main controller |
+| MAX31865 | RTD signal conversion |
+| PT100 | Temperature sensing |
+| SCT-013 | Current sensing |
+| LM318 | Analog signal conditioning |
+| MAX3485 | RS485 communication |
+| LM2596 | DC-DC voltage regulation |
+
+### 4. Communication Interfaces
+
+The PCB includes the following communication interfaces:
+
+- SPI communication between the microcontroller and MAX31865.
+- RS485 communication through the MAX3485 transceiver.
+- GPIO and ADC interfaces for sensor acquisition and system control.
+
+### 5. PCB Design Specifications
+
+- PCB Type: Two-layer PCB
+- Design Software: Altium Designer
+- Routing Layers: Top Layer and Bottom Layer
+- Copper Thickness: 1 oz (approximately 35 µm)
+- Ground Distribution: Copper Polygon Pour
+- Main Controller: STM32F103C8T6
+
+### 6. Design Objectives
+
+The main objectives of this design are:
+
+- Monitoring motor current and temperature.
+- Acquiring analog sensor signals.
+- Processing measurement data using a microcontroller.
+- Providing an industrial communication interface.
+- Implementing power management and signal conditioning circuits.
+- Developing a compact and organized PCB layout.
+
+### 7. Project Status and Limitations
+
+The schematic design and two-layer PCB layout have been completed as part of an engineering practice project.
+
+The design has not yet been fabricated or physically tested. Therefore, electrical performance, measurement accuracy, communication reliability, and thermal behavior have not been experimentally verified.
+
+### 8. Software and Design Tools
+
+- Altium Designer – Schematic and PCB Design
+- STM32 Development Environment – Intended firmware development
+
+### 9. Project Files
+
+The repository includes:
+
+- Altium schematic files (.SchDoc)
+- PCB layout files (.PcbDoc)
+- Altium project file (.PrjPcb)
+- Component libraries and related design resources
+- PCB layout images and 3D visualization
+
+---
+
+**Project Category:** Embedded Systems / Hardware Design / PCB Design
+
+**Project Status:** PCB Design Completed – Hardware Testing Pending
